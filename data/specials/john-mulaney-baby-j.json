@@ -1,0 +1,273 @@
+{
+  "slug": "john-mulaney-baby-j",
+  "title": "Baby J",
+  "comedianId": "john-mulaney",
+  "platform": "Netflix",
+  "year": 2023,
+  "runtimeMin": 80,
+  "watchUrl": "",
+  "status": "draft",
+  "sources": [
+    {
+      "kind": "album",
+      "ref": "itunes:1704066907",
+      "url": "https://music.apple.com/us/album/baby-j/1704066907?uo=4",
+      "fetched": "2026-11-25",
+      "note": "\"Baby J\": 13 tracks, 79 min of audio"
+    }
+  ],
+  "review": {
+    "addedAt": "2026-11-25",
+    "addedBy": "oganesssson",
+    "checks": []
+  },
+  "bits": [
+    {
+      "order": 1,
+      "title": "Miss America",
+      "description": "",
+      "keywords": [],
+      "startSec": 0,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/miss-america/1704066907?i=1704066911&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 0
+      }
+    },
+    {
+      "order": 2,
+      "title": "Lost in New York",
+      "description": "",
+      "keywords": [],
+      "startSec": 478,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/lost-in-new-york/1704066907?i=1704066912&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 478
+      }
+    },
+    {
+      "order": 3,
+      "title": "Star-Studded Intervention",
+      "description": "",
+      "keywords": [],
+      "startSec": 889,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/star-studded-intervention/1704066907?i=1704066913&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 889
+      }
+    },
+    {
+      "order": 4,
+      "title": "Koala Baby Changing Station",
+      "description": "",
+      "keywords": [],
+      "startSec": 1455,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/koala-baby-changing-station/1704066907?i=1704066914&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 1455
+      }
+    },
+    {
+      "order": 5,
+      "title": "Dr. Michael",
+      "description": "",
+      "keywords": [],
+      "startSec": 1766,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/dr-michael/1704066907?i=1704066915&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 1766
+      }
+    },
+    {
+      "order": 6,
+      "title": "A Call from Al Pacino",
+      "description": "",
+      "keywords": [],
+      "startSec": 2234,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/a-call-from-al-pacino/1704066907?i=1704067126&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2234
+      }
+    },
+    {
+      "order": 7,
+      "title": "Baby J",
+      "description": "",
+      "keywords": [],
+      "startSec": 2584,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/baby-j/1704066907?i=1704067127&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2584
+      }
+    },
+    {
+      "order": 8,
+      "title": "John, John and John",
+      "description": "",
+      "keywords": [],
+      "startSec": 2919,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/john-john-and-john/1704066907?i=1704067128&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2919
+      }
+    },
+    {
+      "order": 9,
+      "title": "Breaking up with Your Dealer",
+      "description": "",
+      "keywords": [],
+      "startSec": 3173,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/breaking-up-with-your-dealer/1704066907?i=1704067129&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 3173
+      }
+    },
+    {
+      "order": 10,
+      "title": "Mushing Metals",
+      "description": "",
+      "keywords": [],
+      "startSec": 3372,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/mushing-metals/1704066907?i=1704067130&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 3372
+      }
+    },
+    {
+      "order": 11,
+      "title": "Hello, Old Friend",
+      "description": "",
+      "keywords": [],
+      "startSec": 4054,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/hello-old-friend/1704066907?i=1704067131&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 4054
+      }
+    },
+    {
+      "order": 12,
+      "title": "A Wide-Ranging Conversation",
+      "description": "",
+      "keywords": [],
+      "startSec": 4188,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/a-wide-ranging-conversation/1704066907?i=1704067132&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 4188
+      }
+    },
+    {
+      "order": 13,
+      "title": "Drownin'",
+      "description": "",
+      "keywords": [],
+      "startSec": 4697,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/drownin/1704066907?i=1704067133&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 4697
+      }
+    }
+  ]
+}

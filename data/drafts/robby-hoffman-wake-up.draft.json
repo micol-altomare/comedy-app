@@ -1,0 +1,396 @@
+{
+  "slug": "robby-hoffman-wake-up",
+  "createdAt": "2026-11-25",
+  "skeleton": "album",
+  "sources": [
+    {
+      "kind": "album",
+      "ref": "itunes:6790530086",
+      "url": "https://music.apple.com/us/album/wake-up/6790530086?uo=4",
+      "fetched": "2026-11-25",
+      "note": "Wake Up: 20 tracks, 65 min of audio"
+    }
+  ],
+  "bits": [
+    {
+      "order": 1,
+      "title": "The One The Only Robby Hoffman",
+      "description": "",
+      "keywords": [],
+      "startSec": 0,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/the-one-the-only-robby-hoffman/6790530086?i=6790530092&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 0
+      }
+    },
+    {
+      "order": 2,
+      "title": "Everyone's a Little Gay",
+      "description": "",
+      "keywords": [],
+      "startSec": 50,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/everyones-a-little-gay/6790530086?i=6790530095&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 50
+      }
+    },
+    {
+      "order": 3,
+      "title": "The Makeup of Any Man",
+      "description": "",
+      "keywords": [],
+      "startSec": 227,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/the-makeup-of-any-man/6790530086?i=6790530104&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 227
+      }
+    },
+    {
+      "order": 4,
+      "title": "What About All These Kids",
+      "description": "",
+      "keywords": [],
+      "startSec": 397,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/what-about-all-these-kids/6790530086?i=6790530109&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 397
+      }
+    },
+    {
+      "order": 5,
+      "title": "Sex Traffic",
+      "description": "",
+      "keywords": [],
+      "startSec": 519,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/sex-traffic/6790530086?i=6790530359&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 519
+      }
+    },
+    {
+      "order": 6,
+      "title": "Traffic Traffic",
+      "description": "",
+      "keywords": [],
+      "startSec": 704,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/traffic-traffic/6790530086?i=6790530370&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 704
+      }
+    },
+    {
+      "order": 7,
+      "title": "Abortion",
+      "description": "",
+      "keywords": [],
+      "startSec": 839,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/abortion/6790530086?i=6790530372&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 839
+      }
+    },
+    {
+      "order": 8,
+      "title": "Gay People Having Kids",
+      "description": "",
+      "keywords": [],
+      "startSec": 1154,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/gay-people-having-kids/6790530086?i=6790530374&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 1154
+      }
+    },
+    {
+      "order": 9,
+      "title": "Hard Towel",
+      "description": "",
+      "keywords": [],
+      "startSec": 1544,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/hard-towel/6790530086?i=6790530376&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 1544
+      }
+    },
+    {
+      "order": 10,
+      "title": "Pit Bulls",
+      "description": "",
+      "keywords": [],
+      "startSec": 1686,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/pit-bulls/6790530086?i=6790530377&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 1686
+      }
+    },
+    {
+      "order": 11,
+      "title": "It Gets Worse",
+      "description": "",
+      "keywords": [],
+      "startSec": 1910,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/it-gets-worse/6790530086?i=6790530382&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 1910
+      }
+    },
+    {
+      "order": 12,
+      "title": "Everybody's Queer",
+      "description": "",
+      "keywords": [],
+      "startSec": 2159,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/everybodys-queer/6790530086?i=6790530505&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2159
+      }
+    },
+    {
+      "order": 13,
+      "title": "Are You Trans",
+      "description": "",
+      "keywords": [],
+      "startSec": 2382,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/are-you-trans/6790530086?i=6790530509&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2382
+      }
+    },
+    {
+      "order": 14,
+      "title": "No Backsies",
+      "description": "",
+      "keywords": [],
+      "startSec": 2496,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/no-backsies/6790530086?i=6790530511&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2496
+      }
+    },
+    {
+      "order": 15,
+      "title": "Bisexuals",
+      "description": "",
+      "keywords": [],
+      "startSec": 2630,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/bisexuals/6790530086?i=6790530517&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2630
+      }
+    },
+    {
+      "order": 16,
+      "title": "Opposite Ellen",
+      "description": "",
+      "keywords": [],
+      "startSec": 2759,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/opposite-ellen/6790530086?i=6790530526&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2759
+      }
+    },
+    {
+      "order": 17,
+      "title": "Birthday Party",
+      "description": "",
+      "keywords": [],
+      "startSec": 2885,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/birthday-party/6790530086?i=6790530529&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 2885
+      }
+    },
+    {
+      "order": 18,
+      "title": "One Hot One Smart",
+      "description": "",
+      "keywords": [],
+      "startSec": 3023,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/one-hot-one-smart/6790530086?i=6790530531&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 3023
+      }
+    },
+    {
+      "order": 19,
+      "title": "Bathroom Trash Can",
+      "description": "",
+      "keywords": [],
+      "startSec": 3243,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/bathroom-trash-can/6790530086?i=6790530804&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 3243
+      }
+    },
+    {
+      "order": 20,
+      "title": "My Mother",
+      "description": "",
+      "keywords": [],
+      "startSec": 3675,
+      "timePrecision": "approx",
+      "source": "album",
+      "links": [
+        {
+          "kind": "album_track",
+          "platform": "apple_music",
+          "url": "https://music.apple.com/us/album/my-mother/6790530086?i=6790530805&uo=4"
+        }
+      ],
+      "evidence": {
+        "album": 3675
+      }
+    }
+  ]
+}

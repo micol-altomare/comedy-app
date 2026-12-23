@@ -1,0 +1,9 @@
+{
+  "_note": "YouTube channels that `catalog.py discover` reads through their free RSS feeds. 'platform' channels post official clips tagged #Comedian #Special, which shows a special is out or coming. 'specials' channels post full specials. Followed comedians are in data/comedians.json.",
+  "channels": [
+    { "name": "Netflix Is A Joke", "channelId": "UCObk_g1hQBy0RKKriVX_zOQ", "kind": "platform" },
+    { "name": "800 Pound Gorilla", "channelId": "UChDfWv7HJHh3Z6LxUSo-4jQ", "kind": "specials" },
+    { "name": "Don't Tell Comedy", "channelId": "UC7MgijK9WL_EqCo1juUERwg", "kind": "specials" },
+    { "name": "Comedy Dynamics", "channelId": "UCDUhp92NhqVc0K3jSmWhgvA", "kind": "specials" }
+  ]
+}

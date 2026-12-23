@@ -1,0 +1,58 @@
+{
+  "_note": "Comedians in the catalog. 'follow': true puts them on the watchlist that `catalog.py discover` checks for new releases.",
+  "comedians": [
+    {
+      "id": "ali-wong",
+      "name": "Ali Wong",
+      "follow": true
+    },
+    {
+      "id": "atsuko-okatsuka",
+      "name": "Atsuko Okatsuka",
+      "follow": true
+    },
+    {
+      "id": "david-cross",
+      "name": "David Cross",
+      "follow": true
+    },
+    {
+      "id": "jerrod-carmichael",
+      "name": "Jerrod Carmichael",
+      "follow": true
+    },
+    {
+      "id": "john-mulaney",
+      "name": "John Mulaney",
+      "itunesArtistId": 307807924,
+      "follow": true
+    },
+    {
+      "id": "mark-normand",
+      "name": "Mark Normand",
+      "follow": true
+    },
+    {
+      "id": "mary-beth-barone",
+      "name": "Mary Beth Barone",
+      "follow": true
+    },
+    {
+      "id": "nate-bargatze",
+      "name": "Nate Bargatze",
+      "itunesArtistId": 559880579,
+      "follow": true
+    },
+    {
+      "id": "robby-hoffman",
+      "name": "Robby Hoffman",
+      "itunesArtistId": 1629129110,
+      "follow": true
+    },
+    {
+      "id": "taylor-tomlinson",
+      "name": "Taylor Tomlinson",
+      "follow": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "_note": "Specials found by `catalog.py discover`. Set status to 'ignored' to hide one. `catalog.py add` marks it 'added'.",
+  "candidates": [
+    {
+      "key": "oz-pearlman|magicofthe-mind",
+      "comedian": "Oz Pearlman",
+      "title": "Magicofthe Mind",
+      "status": "new",
+      "firstSeen": "2026-11-25",
+      "followed": false,
+      "signals": [
+        {
+          "source": "youtube:Netflix Is A Joke",
+          "detail": "1 official clip(s) (unsure which tag is the comedian)",
+          "url": "https://www.youtube.com/watch?v=gTsiDrC3JVw",
+          "date": "2026-11-25",
+          "seen": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "key": "cunkon-cinema|diane-morgan",
+      "comedian": "Cunkon Cinema",
+      "title": "Diane Morgan",
+      "status": "new",
+      "firstSeen": "2026-11-25",
+      "followed": false,
+      "signals": [
+        {
+          "source": "youtube:Netflix Is A Joke",
+          "detail": "3 official clip(s) (unsure which tag is the comedian)",
+          "url": "https://www.youtube.com/watch?v=GOHTTSFmAh4",
+          "date": "2026-11-25",
+          "seen": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "key": "nate-bargatze|good-for-nathan",
+      "comedian": "Nate Bargatze",
+      "title": "Good For Nathan",
+      "status": "new",
+      "firstSeen": "2026-11-25",
+      "followed": true,
+      "signals": [
+        {
+          "source": "youtube:Netflix Is A Joke",
+          "detail": "3 official clip(s)",
+          "url": "https://www.youtube.com/watch?v=46no_LVQ7XE",
+          "date": "2026-11-25",
+          "seen": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "key": "adam-gilbert|smoke-if-ya-got-em",
+      "comedian": "Adam Gilbert",
+      "title": "Smoke If Ya Got 'Em",
+      "status": "new",
+      "firstSeen": "2026-11-25",
+      "followed": false,
+      "signals": [
+        {
+          "source": "youtube:Don't Tell Comedy",
+          "detail": "full special upload",
+          "url": "https://www.youtube.com/watch?v=4EHRqje1DQ0",
+          "date": "2026-11-20",
+          "youtubeId": "4EHRqje1DQ0",
+          "seen": "2026-11-25"
+        }
+      ]
+    }
+  ]
+}
